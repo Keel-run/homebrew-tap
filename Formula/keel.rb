@@ -4,27 +4,27 @@
 class Keel < Formula
   desc "Command-line interface of keel.run, the EU developer cloud"
   homepage "https://keel.run"
-  version "0.1.151"
+  version "0.1.152"
 
   on_macos do
     on_arm do
-      url "https://keel.run/download/cli/v0.1.151/keel_darwin_arm64.tar.gz"
-      sha256 "6c4afb7bc429cfc8075b2f3e3ad5a5dba8370c01fcf4af7dc618bc4e436ab6c8"
+      url "https://keel.run/download/cli/v0.1.152/keel_darwin_arm64.tar.gz"
+      sha256 "68b3d42634d157dfae72985c77abf6733217e4cc145cc67e7c6955ce026943d8"
     end
     on_intel do
-      url "https://keel.run/download/cli/v0.1.151/keel_darwin_amd64.tar.gz"
-      sha256 "6b32305b86ba218eee12b53c5d1e7a7d2f35132f5a60b9f9c10f3c61a0872e05"
+      url "https://keel.run/download/cli/v0.1.152/keel_darwin_amd64.tar.gz"
+      sha256 "db4f33e46f42278408321945dee58f1b5a3d9023af581aa1b81a9c11b5bbd13a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://keel.run/download/cli/v0.1.151/keel_linux_arm64.tar.gz"
-      sha256 "d1f97489f0321335e0dc40c0538d9a3ab4397ce7a5b1325e2c4f051629dce0dd"
+      url "https://keel.run/download/cli/v0.1.152/keel_linux_arm64.tar.gz"
+      sha256 "c1bef749264bcbe66e434761926b58bae6d52ffdf588dd254b715719f45d2353"
     end
     on_intel do
-      url "https://keel.run/download/cli/v0.1.151/keel_linux_amd64.tar.gz"
-      sha256 "84f5a2dc9b05e53e0a38c6ffd9f32669e38a7ca0a3dd9881073a6e2a51f22275"
+      url "https://keel.run/download/cli/v0.1.152/keel_linux_amd64.tar.gz"
+      sha256 "ff59706b43927ba6a64cb5f81803d070a35575a3e2c9ba759c5cb158ad5a8b8b"
     end
   end
 
